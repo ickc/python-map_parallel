@@ -51,7 +51,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: prefix-dev/setup-pixi@9936258fee697aff89b3fed6ca1f80a382ef694e # v0.11.3
+      - uses: prefix-dev/setup-pixi@d1af373bdf6d2a003fc7eb787cdc422fc85ab0aa # v0.11.4
         with:
           pixi-version: v0.84.2
           environments: ${{ matrix.environment }}
@@ -69,7 +69,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: prefix-dev/setup-pixi@9936258fee697aff89b3fed6ca1f80a382ef694e # v0.11.3
+      - uses: prefix-dev/setup-pixi@d1af373bdf6d2a003fc7eb787cdc422fc85ab0aa # v0.11.4
         with:
           pixi-version: v0.84.2
           environments: lint
@@ -85,7 +85,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
       - run: uv build
       - name: Test the wheel
         run: uv run --isolated --no-project --python 3.11 --with dist/*.whl --with pytest --with pytest-timeout pytest tests
